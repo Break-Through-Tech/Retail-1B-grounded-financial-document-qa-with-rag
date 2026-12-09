@@ -7,9 +7,9 @@ Break Through Tech AI Studio, Fall 2026 | Retail 1B
 | Name | GitHub Handle | Contribution |
 |------|---------------|--------------|
 | Sarayu Poddutoori | @Sarayu-code | Data Analyzing, Insufficient Evidence Handeling |
-| Amy Rodriguez | @amyherra | Visuals | Testing Pipeline | Website for Project |
-| Barbara Semidey | @bsemidey | EDA | Dense Vector Indexing | Compare Configs & Eval |
-| Pranavi Veluguleti | @pranavivel | EDA | Model Selection and Tuning | Evaluate Frozen Test Set | Hybrid Retrieve Rerank |
+| Amy Rodriguez | @amyherra | Visuals, Testing Pipeline, Website for Project |
+| Barbara Semidey | @bsemidey | EDA, Dense Vector Indexing, Compare Configs & Eval |
+| Pranavi Veluguleti | @pranavivel | EDA, Model Selection and Tuning, Evaluate Frozen Test Set, Hybrid Retrieve Rerank |
 
 ## Project Highlights
 
@@ -187,7 +187,7 @@ The answer-generation evaluation also found areas that need improvement:
 
 These results mean the system is better at locating relevant evidence than consistently grounding the final response and citations. The unsupported-answer rate and citation correctness did not meet the project's initial targets. The main failure categories were retrieval misses, false abstentions, calculation mistakes, misread table values, and citation formatting or support errors. We believe having a better model will fix this.
 
-![TF-IDF, dense, hybrid, and reranked search]()
+![TF-IDF, dense, hybrid, and reranked search](images/graphs.png)
 
 ## Next Steps
 
