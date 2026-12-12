@@ -190,7 +190,7 @@ The answer-generation evaluation also found areas that need improvement:
 
 These results mean the system is better at locating relevant evidence than consistently grounding the final response and citations. The unsupported-answer rate and citation correctness did not meet the project's initial targets. The main failure categories were retrieval misses, false abstentions, calculation mistakes, misread table values, and citation formatting or support errors. Some of these failures, such as calculation mistakes and misread table values, may improve with a stronger generation model. Others, such as retrieval misses, need better table-aware retrieval rather than a bigger model.
 
-![TF-IDF, dense, hybrid, and reranked search](images/graphs.png)
+![TF-IDF, dense, hybrid, and reranked search](images/bargraphs.png)
 
 ## Next Steps
 
