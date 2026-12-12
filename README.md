@@ -6,7 +6,7 @@ Break Through Tech AI Studio, Fall 2026 | Retail 1B
 
 | Name | GitHub Handle | Contribution |
 |------|---------------|--------------|
-| Sarayu Poddutoori | @Sarayu-code | Data Analyzing, Insufficient Evidence Handeling |
+| Sarayu Poddutoori | @Sarayu-code | Data Analyzing, Insufficient Evidence Handling |
 | Amy Rodriguez | @amyherra | Visuals, Testing Pipeline, Website for Project |
 | Barbara Semidey | @bsemidey | EDA, Dense Vector Indexing, Compare Configs & Eval |
 | Pranavi Veluguleti | @pranavivel | EDA, Model Selection and Tuning, Evaluate Frozen Test Set, Hybrid Retrieve Rerank |
@@ -171,11 +171,14 @@ The frozen test contains 32 questions and was evaluated only once after developm
 | Hit@5 | 75.0% (24/32) |
 | TF-IDF baseline Hit@5 | 62.5% (20/32) |
 | Improvement over TF-IDF | 12.5 percentage points |
+| Answer accuracy (automatic match) | 9.4% (3/32), target ≥ 55% |
 | Abstention rate | 34.38% (11/32) |
-| Mean end-to-end latency | 17.013 seconds |
+| Mean end-to-end latency | 17.334 seconds |
 | Model calls per question | 2 |
 
 The final retrieval setup met the project target of at least 70% Hit@5 and improved on the keyword baseline by more than 10 percentage points.
+
+Answer accuracy did not meet the 55% target. The automatic score (`score_32Results.py`) uses strict number and text matching, so it undercounts correct free-text answers that are worded differently from the gold answer. Even so, the human review below confirms that answer quality, not retrieval, is the main gap.
 
 The answer-generation evaluation also found areas that need improvement:
 
@@ -185,13 +188,13 @@ The answer-generation evaluation also found areas that need improvement:
 - 25 of 44 human-reviewed citations were supported
 - 19 of 44 citations were unsupported
 
-These results mean the system is better at locating relevant evidence than consistently grounding the final response and citations. The unsupported-answer rate and citation correctness did not meet the project's initial targets. The main failure categories were retrieval misses, false abstentions, calculation mistakes, misread table values, and citation formatting or support errors. We believe having a better model will fix this.
+These results mean the system is better at locating relevant evidence than consistently grounding the final response and citations. The unsupported-answer rate and citation correctness did not meet the project's initial targets. The main failure categories were retrieval misses, false abstentions, calculation mistakes, misread table values, and citation formatting or support errors. Some of these failures, such as calculation mistakes and misread table values, may improve with a stronger generation model. Others, such as retrieval misses, need better table-aware retrieval rather than a bigger model.
 
 ![TF-IDF, dense, hybrid, and reranked search](images/graphs.png)
 
 ## Next Steps
 
-The main limitation is answer grounding. A stronger table-aware retrieval and citation process should be the first priority. Possibly using a better model too.
+The main limitation is answer grounding. A stronger table-aware retrieval and citation process should be the first priority, followed by testing a larger generation model.
 
 Future work could include:
 
