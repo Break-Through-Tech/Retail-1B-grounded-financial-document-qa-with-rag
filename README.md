@@ -221,4 +221,4 @@ We have not chosen a license yet.
 
 ## Acknowledgements
 
-We thank our Challenge Advisor, SaiSandeep Kantareddy, our AI Coach, Alexandra Ladyzhensky, host company representatives, and the Break Through Tech program team for their guidance and support throughout the project.
+We thank our Challenge Advisor, SaiSandeep Kantareddy, our AI Coach, Alexandra Ladyzhensky, and the Break Through Tech program team for their guidance and support throughout the project.
